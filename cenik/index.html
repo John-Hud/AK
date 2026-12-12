@@ -14,10 +14,8 @@
 <body>
 <header><div class="wrap bar">
   <a class="logo" href="../"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M8 20.5h8M5 7h14"/><path d="M5 7l-3 7M5 7l3 7M2 14a3 3 0 0 0 6 0zM19 7l-3 7M19 7l3 7M16 14a3 3 0 0 0 6 0z"/></svg>Hudeček – Malasková</a>
-  <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav">
-    <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu
-  </button>
-  <nav id="main-nav" aria-label="Hlavní menu"><a href="../#sluzby">Služby</a><a href="../o-nas/">O nás</a><a href="#top" aria-current="page">Ceník</a><a href="../#kontakt">Kontakt</a></nav>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <nav id="nav" aria-label="Hlavní menu"><a href="../#sluzby">Služby</a><a href="../../o-nas/">O nás</a><a href="../cenik/">Ceník</a><a href="../#kontakt">Kontakt</a></nav>
 </div></header>
 <div class="wrap">
   <main id="top">
@@ -28,30 +26,17 @@
       <p>Podle povahy poskytované právní služby domlouváme s klientem způsob určení výše odměny jedním z následujících způsobů:</p>
       <div class="pricing">
         <div><h3>Úkonová odměna</h3><p>Odměna za naše služby je určena počtem úkonů právní služby, které v konkrétní věci pro klienta učiníme (úkonem se přitom rozumí např. porada s klientem, převzetí zastoupení či obhajoby, sepsání vyjádření či podání k soudu, případně jiným orgánům apod.). Pevná částka za každý úkon právní služby je dle povahy věci přímo stanovena advokátním tarifem s tím, že po dohodě s klientem může být výše tarifně stanovené odměny přiměřeně snížena.</p></div>
-        <div><h3>Časová odměna</h3><p>Odměna za služby je určena počtem hodin, které konkrétní právní službě věnujeme. Přibliný odhad počtu hodin klientovi vyčíslíme na úvodní poradě.</p></div>
-        <div><h3>Paušální odměna</h3><p>Odměna za naše služby je sjednána pevnou částkou za kompletní vyřízení věci, jejíž výši s klientem dohodneme při převzetí zastoupení či obhajoby.</p></div>
+        <div><h3>Časová odměna</h3><p>Odměna za služby je určena počtem hodin, které konkrétní právní službě věnujeme. Přibližný odhad počtu hodin klientovi vyčíslime na úvodní poradě.</p></div>
+        <div><h3>Paušální odměna</h3><p>Odměna za naše služby je sjednána pevnou částkou za kompletní vyřízení věci, jejíž výše s klientem dohodneme při převzetí zastoupení či obhajoby.</p></div>
       </div>
       <p class="pnote">Smluvní odměnu stanovíme s přihlédnutím k časové a odborné náročnosti věci, zohledňujeme také finanční možnosti klienta. Odměnu za právní služby lze platit zálohově, případně ve splátkách. Při převzetí věci vždy informujeme klienta o předpokládaném rozsahu práce a o celkových nákladech a hotových výlohách, které mu budou účtovány.</p>
     </section>
+
+    
   </main>
   <footer><span>© AK Hudeček – Malasková</span></footer>
 </div>
-<script>
-(function(){
-  var btn=document.querySelector('.nav-toggle'),nav=document.getElementById('main-nav');
-  if(!btn||!nav)return;
-  btn.addEventListener('click',function(){
-    var open=nav.classList.toggle('open');
-    btn.setAttribute('aria-expanded',open);
-  });
-  nav.querySelectorAll('a').forEach(function(a){
-    a.addEventListener('click',function(){
-      nav.classList.remove('open');
-      btn.setAttribute('aria-expanded','false');
-    });
-  });
-})();
-</script>
 <script>(function(){var els=document.querySelectorAll('.block,.card,.title');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15,rootMargin:'0px 0px -5% 0px'});els.forEach(function(e){var i=Array.prototype.indexOf.call(e.parentNode.children,e);e.style.transitionDelay=(i%3)*90+'ms';io.observe(e)})})();</script>
+<script src="../menu.js" defer></script>
 </body>
 </html>

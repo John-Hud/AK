@@ -14,10 +14,8 @@
 <body>
 <header><div class="wrap bar">
   <a class="logo" href="#top"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M8 20.5h8M5 7h14"/><path d="M5 7l-3 7M5 7l3 7M2 14a3 3 0 0 0 6 0zM19 7l-3 7M19 7l3 7M16 14a3 3 0 0 0 6 0z"/></svg>Hudeček – Malasková</a>
-  <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav">
-    <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu
-  </button>
-  <nav id="main-nav" aria-label="Hlavní menu"><a href="#sluzby">Služby</a><a href="o-nas/">O nás</a><a href="cenik/">Ceník</a><a href="#kontakt">Kontakt</a></nav>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <nav id="nav" aria-label="Hlavní menu"><a href="#sluzby">Služby</a><a href="./o-nas/">O nás</a><a href="cenik/">Ceník</a><a href="#kontakt">Kontakt</a></nav>
 </div></header>
 <div class="wrap">
   <main id="top">
@@ -45,15 +43,10 @@
     <section class="block about" style="margin-top:3rem">
       <h2><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V9l8-5 8 5v12M2 21h20M9 21v-6h6v6M8 11h1M15 11h1"/></svg>O kanceláři</h2>
       <p>Kancelář funguje od roku 2003. Dříve sídlila na Kateřinské 5 pod názvem Hudeček – Němečková. Koncem roku 2009 se přestěhovala do advokátní vily na Krapkově 38.</p>
-      <a class="btn" href="o-nas/">Více o nás a advokátech</a>
-    </section>
+      
+    <a class="btn" href="o-nas/">Více o nás a advokátech</a></section>
 
-    <section class="block" id="cenik-link">
-      <h2><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg>Ceník</h2>
-      <p>Výši odměny advokáta stanoví zákon o advokacii a advokátní tarif. Způsoby určení odměny najdete na samostatné stránce.</p>
-      <a class="btn" href="cenik/">Zobrazit ceník</a>
-    </section>
-
+    <section class="block" id="cenik-link"><h2><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg>Ceník</h2><p>Výši odměny advokáta stanoví zákon o advokacii a advokátní tarif. Způsoby určení odměny najdete na samostatné stránce.</p><a class="btn" href="cenik/">Zobrazit ceník</a></section>
     <section class="block" id="kontakt">
       <h2><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Kontakt</h2>
       <div class="two">
@@ -62,32 +55,30 @@
           <a class="tel" href="tel:+420777132787"><small>JUDr. Markéta Malasková</small>777 132 787</a>
         </div>
         <dl>
-          <dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Adresa</dt>
-          <dd>AK Hudeček – Malasková<br>Krapkova 38, 779 00 Olomouc
-            <div class="map" id="map">
-              <iframe src="https://www.google.com/maps?q=Krapkova+38,+779+00+Olomouc&output=embed" title="Mapa: Krapkova 38, Olomouc" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-            </div>
-          </dd>
-          <dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3 7l9 6 9-6"/></svg>E-mail</dt>
-          <dd><a href="mailto:hudecek.malaskova@volny.cz">hudecek.malaskova@volny.cz</a></dd>
-          <dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Pracovní doba</dt>
-          <dd>pondělí až pátek, 8:00–15:30, jiný čas po dohodě. Často jsme mimo kancelář, proto si schůzku domluvte předem telefonicky.</dd>
+          <dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Adresa</dt><dd>AK Hudeček – Malasková<br>Krapkova 38, 779 00 Olomouc<div class="map" id="map"><iframe src="https://www.google.com/maps?q=Krapkova+38,+779+00+Olomouc&amp;output=embed" title="Mapa: Krapkova 38, Olomouc" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></dd>
+          <dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3 7l9 6 9-6"/></svg>E-mail</dt><dd><a href="mailto:hudecek.malaskova@volny.cz">hudecek.malaskova@volny.cz</a></dd>
+          <dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Pracovní doba</dt><dd>pondělí až pátek, 8:00–15:30, jiný čas po dohodě. Často jsme mimo kancelář, proto si schůzku domluvte předem telefonicky.</dd>
         </dl>
       </div>
       <a class="btn" href="https://www.openstreetmap.org/search?query=Krapkova%2038%20Olomouc" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Zobrazit na mapě</a>
     </section>
-
-    <section class="block" id="napiste">
+  <section class="block" id="napiste">
       <h2><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3 7l9 6 9-6"/></svg>Napište nám</h2>
-      <form action="https://api.web3forms.com/submit" method="POST">
+      <form id="mailform" action="https://api.web3forms.com/submit" method="POST">
         <input type="hidden" name="access_key" value="c1e1726d-1398-40cc-a25a-289bdbb99230">
+        <input type="hidden" name="subject" value="Nová zpráva z webu hudecek-malaskova.cz">
+        <input type="hidden" name="from_name" value="Web AK Hudeček – Malasková">
+        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
         <label>Jméno<input type="text" name="name" required autocomplete="name"></label>
-        <label>Vaše e-mailová adresa<input type="email" name="email" required autocomplete="email"></label>
+        <label>Váš e-mail<input type="email" name="email" required autocomplete="email"></label>
         <label>Zpráva<textarea name="message" required></textarea></label>
-        <label class="chk"><input type="checkbox" required>Souhlasím, že kancelář zpracuje moje údaje za účelem odpovědi na dotaz.</label>
+        <label class="chk"><input type="checkbox" name="souhlas" value="ano" required>Souhlasím, že kancelář zpracuje moje údaje za účelem odpovědi na dotaz. Zpráva se odesílá prostřednictvím služby Web3Forms.</label>
         <button class="btn" type="submit">Odeslat zprávu</button>
+        <p class="fnote" id="fstatus" role="status" aria-live="polite"></p>
+        <p class="fnote">Zpráva se odešle přímo z webu a přijde na e-mail kanceláře.</p>
       </form>
     </section>
+  
   </main>
   <footer><span>© AK Hudeček – Malasková</span></footer>
 </div>
@@ -103,23 +94,7 @@
     document.getElementById('st-text').textContent=open?'Dnes do 15:30. Schůzku domluvte telefonicky.':'Po–Pá 8:00–15:30. Schůzku domluvte telefonicky.';
   }catch(e){}
 })();
-</script>
-<script>
-(function(){
-  var btn=document.querySelector('.nav-toggle'),nav=document.getElementById('main-nav');
-  if(!btn||!nav)return;
-  btn.addEventListener('click',function(){
-    var open=nav.classList.toggle('open');
-    btn.setAttribute('aria-expanded',open);
-  });
-  nav.querySelectorAll('a').forEach(function(a){
-    a.addEventListener('click',function(){
-      nav.classList.remove('open');
-      btn.setAttribute('aria-expanded','false');
-    });
-  });
-})();
-</script>
-<script>(function(){var els=document.querySelectorAll('.block,.card,.title');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15,rootMargin:'0px 0px -5% 0px'});els.forEach(function(e){var i=Array.prototype.indexOf.call(e.parentNode.children,e);e.style.transitionDelay=(i%3)*90+'ms';io.observe(e)})})();</script>
+</script><script>(function(){var f=document.getElementById('mailform'),s=document.getElementById('fstatus'),b=f.querySelector('button');f.addEventListener('submit',function(e){e.preventDefault();b.disabled=true;s.textContent='Odesílám…';fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){return r.json()}).then(function(d){if(d.success){f.reset();s.textContent='Děkujeme, zpráva byla odeslána. Ozveme se vám co nejdříve.'}else{throw 0}}).catch(function(){s.textContent='Zprávu se nepodařilo odeslat. Zkuste to prosím znovu, nebo nám zavolejte.'}).finally(function(){b.disabled=false})})})();</script><script>(function(){var els=document.querySelectorAll('.block,.card,.title');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15,rootMargin:'0px 0px -5% 0px'});els.forEach(function(e){var i=Array.prototype.indexOf.call(e.parentNode.children,e);e.style.transitionDelay=(i%3)*90+'ms';io.observe(e)})})();</script>
+<script src="menu.js" defer></script>
 </body>
 </html>
