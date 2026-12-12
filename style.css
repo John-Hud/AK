@@ -117,3 +117,9 @@ h1{font-size:1.9rem}
 .block h2{font-size:1.3rem}
 .map{height:16rem}
 }
+a.card{display:block;text-decoration:none;color:var(--on-block)}
+a.card:hover{background:var(--block-2)}
+a.card .more{font-weight:600;color:#fff}
+.svc{grid-template-columns:repeat(auto-fit,minmax(19rem,1fr))}
+.card ul{margin:.9rem 0 0;padding-left:1.1rem;color:var(--on-block-soft);font-size:.95rem}
+.card li{margin-bottom:.45rem}
