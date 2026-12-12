@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>O nás | AK Hudeček – Malasková</title>
+<meta name="description" content="Advokáti JUDr. Michal Hudeček a JUDr. Markéta Malasková, Olomouc.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M8 20.5h8M5 7h14"/><path d="M5 7l-3 7M5 7l3 7M2 14a3 3 0 0 0 6 0zM19 7l-3 7M19 7l3 7M16 14a3 3 0 0 0 6 0z"/></svg>Hudeček – Malasková</a>
+  <nav aria-label="Hlavní menu"><a href="../#sluzby">Služby</a><a href="../../o-nas/">O nás</a><a href="../cenik/">Ceník</a><a href="../#kontakt">Kontakt</a></nav>
+</div></header>
+<div class="wrap">
+  <main id="top">
+    <div class="hero"><div><h1>O nás</h1><p>Advokátní kancelář Hudeček – Malasková, Olomouc, od roku 2003.</p></div></div>
+    <h2 class="title" id="advokati">Advokáti</h2>
+    <div class="cards">
+      <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><h3>JUDr. Michal Hudeček</h3><p>Advokát v AK Hudeček – Malasková, Olomouc. K dispozici v pracovní dny od 8 do 15:30, po dohodě i jindy.</p><p><a class="tel" href="tel:+420776661707">776 661 707</a></p><p>Vzdělání, praxi a specializaci doplníme podle podkladů od advokáta.</p></div>
+      <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><h3>JUDr. Markéta Malasková</h3><p>Advokátka v AK Hudeček – Malasková, Olomouc. K dispozici v pracovní dny od 8 do 15:30, po dohodě i jindy.</p><p><a class="tel" href="tel:+420777132787">777 132 787</a></p><p>Vzdělání, praxi a specializaci doplníme podle podkladů od advokátky.</p></div>
+    </div>
+
+    <section class="block"><h2>Spolupráce</h2><p>Ve stejných prostorách působí advokáti JUDr. Petr Kyselák, Mgr. Martin Lorenc a Mgr. Vendula Majorová, se kterými kancelář úzce spolupracuje.</p></section>
+    
+  </main>
+  <footer><span>© AK Hudeček – Malasková</span></footer>
+</div>
+<script>(function(){var els=document.querySelectorAll('.block,.card,.title');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15,rootMargin:'0px 0px -5% 0px'});els.forEach(function(e){var i=Array.prototype.indexOf.call(e.parentNode.children,e);e.style.transitionDelay=(i%3)*90+'ms';io.observe(e)})})();</script>
+</body>
+</html>
