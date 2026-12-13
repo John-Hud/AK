@@ -18,7 +18,7 @@
 <header><div class="wrap bar">
   <a class="logo" href="../"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M8 20.5h8M5 7h14"/><path d="M5 7l-3 7M5 7l3 7M2 14a3 3 0 0 0 6 0zM19 7l-3 7M19 7l3 7M16 14a3 3 0 0 0 6 0z"/></svg>Hudeček – Malasková</a>
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-  <nav id="nav" aria-label="Hlavní menu"><a href="../sluzby/">Služby</a><a href="../../o-nas/">O nás</a><a href="../cenik/">Ceník</a><a href="../#kontakt">Kontakt</a></nav>
+  <nav id="nav" aria-label="Hlavní menu"><a href="../sluzby/">Služby</a><a href="../o-nas/">O nás</a><a href="../cenik/">Ceník</a><a href="../#kontakt">Kontakt</a></nav>
 </div></header>
 <div class="wrap">
   <main id="top">
@@ -34,7 +34,10 @@
     </main>
   <footer><span>© AK Hudeček – Malasková</span><span>Osobní údaje z e-mailů zpracováváme jen k vyřízení vašeho dotazu.</span></footer>
 </div>
-<script>(function(){var els=document.querySelectorAll('.block,.card,.title');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15,rootMargin:'0px 0px -5% 0px'});els.forEach(function(e){var i=Array.prototype.indexOf.call(e.parentNode.children,e);e.style.transitionDelay=(i%3)*90+'ms';io.observe(e)})})();</script>
+<script>(function(){var els=document.querySelectorAll('.block,.card,.title');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+function col(e){var p=e.parentNode,t=e.offsetTop,l=e.offsetLeft,n=0;for(var k=0;k<p.children.length;k++){var s=p.children[k];if(s!==e&&s.offsetTop===t&&s.offsetLeft<l)n++}return n}
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){var e=x.target;e.style.transitionDelay=(e.classList.contains('card')?col(e)*130:0)+'ms';e.classList.add('in');io.unobserve(e)}})},{threshold:0,rootMargin:'0px 0px 100px 0px'});
+els.forEach(function(e){io.observe(e)})})();</script>
 <script src="../menu.js" defer></script>
 </body>
 </html>

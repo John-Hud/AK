@@ -18,7 +18,7 @@
 <header><div class="wrap bar">
   <a class="logo" href="#top"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M8 20.5h8M5 7h14"/><path d="M5 7l-3 7M5 7l3 7M2 14a3 3 0 0 0 6 0zM19 7l-3 7M19 7l3 7M16 14a3 3 0 0 0 6 0z"/></svg>Hudeček – Malasková</a>
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-  <nav id="nav" aria-label="Hlavní menu"><a href="sluzby/">Služby</a><a href="./o-nas/">O nás</a><a href="cenik/">Ceník</a><a href="#kontakt">Kontakt</a></nav>
+  <nav id="nav" aria-label="Hlavní menu"><a href="sluzby/">Služby</a><a href="o-nas/">O nás</a><a href="cenik/">Ceník</a><a href="#kontakt">Kontakt</a></nav>
 </div></header>
 <div class="wrap">
   <main id="top">
@@ -54,7 +54,7 @@
         <div>
           <a class="tel" href="tel:+420776661707"><small>JUDr. Michal Hudeček</small>776 661 707</a>
           <a class="tel" href="tel:+420777132787"><small>JUDr. Markéta Malasková</small>777 132 787</a>
-          <div class="photo wide" role="img" aria-label="Místo pro fotografii kanceláře"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><circle cx="9" cy="10" r="1.5"/><path d="M3 17l5-4 4 3 3-2 6 4"/></svg><span>Fotografie kanceláře</span></div>
+          <img class="office" src="img/kancelar.jpg" width="1200" height="799" loading="lazy" alt="Budova advokátní kanceláře na Krapkově 38 v Olomouci">
         </div>
         <dl>
           <dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Adresa</dt><dd>AK Hudeček – Malasková<br>Krapkova 38, 779 00 Olomouc<div class="map" id="map"><iframe src="https://maps.google.com/maps?q=Krapkova%2038%2C%20779%2000%20Olomouc&amp;hl=cs&amp;z=17&amp;output=embed" title="Mapa: Krapkova 38, Olomouc" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></dd>
@@ -77,7 +77,10 @@
   </main>
   <footer><span>© AK Hudeček – Malasková</span><span>Osobní údaje z e-mailů zpracováváme jen k vyřízení vašeho dotazu.</span></footer>
 </div>
-<script>document.getElementById('mailform').addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('f-name').value.trim(),m=document.getElementById('f-mail').value.trim(),t=document.getElementById('f-msg').value.trim();var b=t+'\n\nJméno: '+n+'\nE-mail: '+m;window.location.href='mailto:hudecek.malaskova@volny.cz?subject='+encodeURIComponent('Dotaz z webu – '+n)+'&body='+encodeURIComponent(b)});</script><script>(function(){var els=document.querySelectorAll('.block,.card,.title');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15,rootMargin:'0px 0px -5% 0px'});els.forEach(function(e){var i=Array.prototype.indexOf.call(e.parentNode.children,e);e.style.transitionDelay=(i%3)*90+'ms';io.observe(e)})})();</script>
+<script>document.getElementById('mailform').addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('f-name').value.trim(),m=document.getElementById('f-mail').value.trim(),t=document.getElementById('f-msg').value.trim();var b=t+'\n\nJméno: '+n+'\nE-mail: '+m;window.location.href='mailto:hudecek.malaskova@volny.cz?subject='+encodeURIComponent('Dotaz z webu – '+n)+'&body='+encodeURIComponent(b)});</script><script>(function(){var els=document.querySelectorAll('.block,.card,.title');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+function col(e){var p=e.parentNode,t=e.offsetTop,l=e.offsetLeft,n=0;for(var k=0;k<p.children.length;k++){var s=p.children[k];if(s!==e&&s.offsetTop===t&&s.offsetLeft<l)n++}return n}
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){var e=x.target;e.style.transitionDelay=(e.classList.contains('card')?col(e)*130:0)+'ms';e.classList.add('in');io.unobserve(e)}})},{threshold:0,rootMargin:'0px 0px 100px 0px'});
+els.forEach(function(e){io.observe(e)})})();</script>
 <script src="menu.js" defer></script>
 </body>
 </html>
