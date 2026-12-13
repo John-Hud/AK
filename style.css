@@ -84,7 +84,9 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;display:flex;justi
 .pinfo h3{font-size:1.35rem}
 .lbl{margin:1.25rem 0 .5rem;font-weight:600;font-size:.9rem;letter-spacing:.04em;text-transform:uppercase}
 .chips{list-style:none;margin:0 0 1.25rem;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
-.chips li{border:1px solid rgba(255,255,255,.4);padding:.25rem .8rem;font-size:.9rem}
+.chips li{border:1px solid rgba(255,255,255,.4);font-size:.9rem}
+.chips a{display:block;padding:.25rem .8rem;color:#fff;text-decoration:none}
+.chips li:hover{background:rgba(255,255,255,.15);border-color:#fff}
 @media (max-width:760px){
 .bar{flex-wrap:wrap}
 .menu-btn{display:block}
@@ -132,3 +134,9 @@ a.card:hover .more{background:#e6eefb}
 .photo-hero::before{background:linear-gradient(90deg,rgba(18,48,106,.95) 0%,rgba(18,48,106,.82) 50%,rgba(18,48,106,.5) 100%),url("img/olomouc.jpg") 30% 40%/cover no-repeat,var(--block)}
 @media (max-width:760px){.photo-hero{min-height:0}.photo-hero::before{background:linear-gradient(rgba(18,48,106,.82),rgba(18,48,106,.82)),url("img/olomouc.jpg") 34% 30%/cover no-repeat,var(--block)}}
 .office{display:block;width:100%;height:auto;margin-top:1.5rem;box-shadow:0 8px 20px rgba(0,0,0,.3)}
+@keyframes flash{0%{box-shadow:0 0 0 0 rgba(240,179,122,0)}18%{box-shadow:0 0 0 5px rgba(240,179,122,.95),0 0 32px rgba(240,179,122,.65);background:var(--block-2)}70%{box-shadow:0 0 0 5px rgba(240,179,122,.5),0 0 20px rgba(240,179,122,.3);background:var(--block-2)}100%{box-shadow:0 8px 20px rgba(13,22,38,.15);background:var(--block)}}
+.card.flash{animation:flash 2.4s ease}
+@media (prefers-reduced-motion:reduce){.card.flash{animation:none;outline:3px solid #f0b37a}}
+.chips li{transition:background-color .35s ease,border-color .35s ease,transform .35s ease}
+.chips li:hover{transform:translateY(-2px)}
+@media (prefers-reduced-motion:reduce){.chips li{transition:none}.chips li:hover{transform:none}}
