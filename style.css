@@ -78,7 +78,7 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;display:flex;justi
 .menu-btn{display:none;background:none;border:1px solid rgba(255,255,255,.5);color:#fff;padding:.5rem .6rem;cursor:pointer;line-height:0}
 .menu-btn svg{width:1.6rem;height:1.6rem;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round}
 .stack{grid-template-columns:1fr}
-.person{display:grid;grid-template-columns:13rem 1fr;gap:2rem;align-items:start;padding:2rem}
+.person{display:grid;grid-template-columns:1fr;gap:2rem;align-items:start;padding:2rem}
 .photo{aspect-ratio:4/5;background:rgba(255,255,255,.08);border:1px dashed rgba(255,255,255,.4);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.4rem;color:var(--on-block-soft);font-size:.85rem}
 .photo svg{width:3rem;height:3rem;margin:0}
 .pinfo h3{font-size:1.35rem}
