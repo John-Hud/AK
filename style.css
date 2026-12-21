@@ -140,3 +140,4 @@ a.card:hover .more{background:#e6eefb}
 .chips li{transition:background-color .35s ease,border-color .35s ease,transform .35s ease}
 .chips li:hover{transform:translateY(-2px)}
 @media (prefers-reduced-motion:reduce){.chips li{transition:none}.chips li:hover{transform:none}}
+@media (max-width:760px){#sluzby + .cards > div.card{display:none}}
